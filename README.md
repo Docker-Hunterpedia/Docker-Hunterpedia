@@ -183,6 +183,9 @@ Open-source framework for designing digital experiences that empower senior user
 
 <div align="center">
 
+<a href="https://github.com/Docker-Hunterpedia/public-api-lists"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Docker-Hunterpedia&repo=public-api-lists&show_owner=false&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" alt="public-api-lists" height="115" /></a>
+<a href="https://github.com/Docker-Hunterpedia/public-apis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Docker-Hunterpedia&repo=public-apis&show_owner=false&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" alt="public-apis" height="115" /></a>
+
 <a href="https://github.com/Docker-Hunterpedia/awesome-docker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Docker-Hunterpedia&repo=awesome-docker&show_owner=false&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" alt="awesome-docker" height="115" /></a>
 <a href="https://github.com/Docker-Hunterpedia/awesome-keycloak"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Docker-Hunterpedia&repo=awesome-keycloak&show_owner=false&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" alt="awesome-keycloak" height="115" /></a>
 

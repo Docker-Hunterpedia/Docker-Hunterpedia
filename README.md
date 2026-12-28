@@ -15,9 +15,9 @@
 <a href="https://github.com/Docker-Hunterpedia/ReverseDock"><img src="assets/cards/Docker-Hunterpedia--ReverseDock.svg" width="406" alt="ReverseDock. A reverse proxy in Rust, built on Cloudflare Pingora. Rust · Apache-2.0 · 4 stars."></a>
 <a href="https://github.com/kast-cms/kast"><img src="assets/cards/kast-cms--kast.svg" width="406" alt="Kast. A headless CMS with a built-in MCP server and Arabic support. TypeScript · MIT · 3 stars."></a>
 <a href="https://github.com/System-Desgin/AgentDS"><img src="assets/cards/System-Desgin--AgentDS.svg" width="406" alt="AgentDS. Design systems as DESIGN.md files for coding agents. TypeScript · Apache-2.0 · 3 stars."></a>
+<a href="https://github.com/Docker-Hunterpedia/serverdock"><img src="assets/cards/Docker-Hunterpedia--serverdock.svg" width="406" alt="ServerDock. A self-hosted PaaS that runs on a 1 GB VPS. Go · AGPL-3.0 · 2 stars."></a>
 <a href="https://github.com/Docker-Hunterpedia/seo-mcp-server"><img src="assets/cards/Docker-Hunterpedia--seo-mcp-server.svg" width="406" alt="SEO MCP Server. SEO checks and audits for AI assistants. TypeScript · MIT · 2 stars."></a>
 <a href="https://github.com/Docker-Hunterpedia/StatusDock"><img src="assets/cards/Docker-Hunterpedia--StatusDock.svg" width="406" alt="StatusDock. A self-hosted status page on Payload and Next.js. TypeScript · MIT · 2 stars."></a>
-<a href="https://github.com/Docker-Hunterpedia/serverdock"><img src="assets/cards/Docker-Hunterpedia--serverdock.svg" width="406" alt="ServerDock. A self-hosted PaaS that runs on a 1 GB VPS. Go · AGPL-3.0 · 1 star."></a>
 </p>
 
 <!-- PUBLIC-REPOS:END -->
